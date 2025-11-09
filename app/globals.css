@@ -1,0 +1,491 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =================================================================== */
+/* APPLE DESIGN SYSTEM - NIVEL PREMIUM                              */
+/* =================================================================== */
+
+/* Variables CSS Apple */
+:root {
+  /* Sistema de Espaciado Apple (Base 4px) */
+  --space-0: 0;
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.25rem;   /* 20px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-8: 2rem;      /* 32px */
+  --space-10: 2.5rem;   /* 40px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+  --space-20: 5rem;     /* 80px */
+  --space-24: 6rem;     /* 96px */
+
+  /* Blues Apple */
+  --blue-50: #f0f9ff;
+  --blue-100: #e0f2fe;
+  --blue-500: #3b82f6;
+  --blue-600: #007AFF; /* Azul Apple principal */
+  --blue-700: #0056CC;
+  --blue-800: #003D99;
+
+  /* Neutrals Apple */
+  --gray-50: #f9fafb;
+  --gray-100: #f3f4f6;
+  --gray-200: #e5e7eb;
+  --gray-300: #d1d5db;
+  --gray-400: #9ca3af;
+  --gray-500: #6b7280;
+  --gray-600: #4b5563; /* Más oscuro que el genérico */
+  --gray-700: #374151;
+  --gray-800: #1f2937;
+  --gray-900: #111827;
+
+  /* Backgrounds Apple */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f9fafb;
+  --bg-tertiary: #f3f4f6;
+
+  /* System Colors Apple */
+  --system-blue: #007AFF;
+  --system-green: #34C759;
+  --system-red: #FF3B30;
+  --system-orange: #FF9500;
+  --system-yellow: #FFCC00;
+  --system-purple: #AF52DE;
+
+  /* Typography System */
+  --font-text: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif;
+}
+
+/* =================================================================== */
+/* TIPOGRAFÍA APPLE                                                 */
+/* =================================================================== */
+
+/* Text Scale Apple */
+.text-xs-apple { font-size: 0.75rem; line-height: 1rem; }
+.text-sm-apple { font-size: 0.875rem; line-height: 1.25rem; }
+.text-base-apple { font-size: 1rem; line-height: 1.5rem; }
+.text-lg-apple { font-size: 1.125rem; line-height: 1.75rem; }
+.text-xl-apple { font-size: 1.25rem; line-height: 1.75rem; }
+.text-2xl-apple { font-size: 1.5rem; line-height: 2rem; }
+.text-3xl-apple { font-size: 1.875rem; line-height: 2.25rem; }
+.text-4xl-apple { font-size: 2.25rem; line-height: 2.5rem; }
+.text-5xl-apple { font-size: 3rem; line-height: 1; }
+.text-6xl-apple { font-size: 3.75rem; line-height: 1; }
+.text-7xl-apple { font-size: 4.5rem; line-height: 1; }
+
+/* Font Weights específicos Apple */
+.font-medium-apple { font-weight: 500; }
+.font-semibold-apple { font-weight: 600; }
+.font-bold-apple { font-weight: 700; }
+.font-extrabold-apple { font-weight: 800; }
+
+/* Responsive Typography Apple */
+@media (max-width: 640px) {
+  .text-responsive-hero {
+    font-size: 2.5rem;
+    line-height: 1.1;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  .text-responsive-hero {
+    font-size: 3.5rem;
+    line-height: 1.1;
+  }
+}
+
+@media (min-width: 1025px) {
+  .text-responsive-hero {
+    font-size: 4.5rem;
+    line-height: 1;
+  }
+}
+
+/* =================================================================== */
+/* ESPACIADO APPLE                                                  */
+/* =================================================================== */
+
+/* Container Padding consistente */
+.container-padding-apple {
+  padding-left: var(--space-6);
+  padding-right: var(--space-6);
+}
+
+@media (min-width: 640px) {
+  .container-padding-apple {
+    padding-left: var(--space-8);
+    padding-right: var(--space-8);
+  }
+}
+
+@media (min-width: 1024px) {
+  .container-padding-apple {
+    padding-left: var(--space-12);
+    padding-right: var(--space-12);
+  }
+}
+
+/* Section Padding consistente */
+.section-padding-apple {
+  padding-top: var(--space-20);
+  padding-bottom: var(--space-20);
+}
+
+/* Gap system */
+.gap-apple-sm { gap: var(--space-4); }
+.gap-apple-md { gap: var(--space-6); }
+.gap-apple-lg { gap: var(--space-8); }
+.gap-apple-xl { gap: var(--space-12); }
+
+/* =================================================================== */
+/* SHADOWS APPLE                                                   */
+/* =================================================================== */
+
+.shadow-apple-sm {
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05),
+              0 0 1px 0 rgba(0, 0, 0, 0.1);
+}
+
+.shadow-apple-md {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+              0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.shadow-apple-lg {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+              0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.shadow-apple-xl {
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+              0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* =================================================================== */
+/* EASING FUNCTIONS APPLE                                          */
+/* =================================================================== */
+
+.ease-apple {
+  transition-timing-function: cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+.ease-apple-out {
+  transition-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+}
+
+.ease-apple-in {
+  transition-timing-function: cubic-bezier(0.42, 0, 1, 1);
+}
+
+.ease-apple-in-out {
+  transition-timing-function: cubic-bezier(0.42, 0, 0.58, 1);
+}
+
+/* =================================================================== */
+/* MICROINTERACCIONES APPLE                                        */
+/* =================================================================== */
+
+/* Buttons Apple */
+.button-apple {
+  transition: all 0.2s ease-apple;
+  transform: translateZ(0); /* Hardware acceleration */
+}
+
+.button-apple:hover {
+  transform: translateZ(0) scale(1.02);
+}
+
+.button-apple:active {
+  transform: translateZ(0) scale(0.98);
+  transition-duration: 0.1s;
+}
+
+/* Card hover Apple */
+.card-apple {
+  transition: all 0.3s ease-apple-out;
+}
+
+.card-apple:hover {
+  transform: translateY(-2px);
+}
+
+/* Focus states Apple */
+.focus-apple:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.3);
+}
+
+/* Touch targets Apple */
+.touch-target-apple {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+/* Loading states Apple */
+@keyframes pulse-apple {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+.loading-apple {
+  animation: pulse-apple 1.5s ease-in-out infinite;
+}
+
+/* =================================================================== */
+/* RESPONSIVE APPLE                                                 */
+/* =================================================================== */
+
+/* Mobile optimizations */
+@media (max-width: 640px) {
+  .mobile-stack {
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .mobile-full-width {
+    width: 100%;
+  }
+}
+
+/* =================================================================== */
+/* BASE STYLES APPLE                                               */
+/* =================================================================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar Apple */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--gray-300);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gray-400);
+}
+
+/* Focus styles for accessibility Apple */
+*:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.3);
+}
+
+/* Custom selection Apple */
+::selection {
+  background-color: var(--system-blue);
+  color: white;
+}
+
+/* =================================================================== */
+/* COMPONENTES APPLE REFINADOS                                     */
+/* =================================================================== */
+
+/* Botones primarios Apple */
+.btn-primary-apple {
+  background-color: var(--system-blue);
+  color: white;
+  padding: var(--space-3) var(--space-8);
+  border-radius: 9999px;
+  font-weight: var(--font-semibold-apple);
+  transition: all 0.2s ease-apple;
+  transform: translateZ(0);
+  border: none;
+  cursor: pointer;
+  min-height: 44px;
+}
+
+.btn-primary-apple:hover {
+  transform: translateZ(0) scale(1.02);
+  background-color: #0056CC;
+}
+
+.btn-primary-apple:active {
+  transform: translateZ(0) scale(0.98);
+  transition-duration: 0.1s;
+}
+
+.btn-primary-apple:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.3);
+}
+
+/* Botones secundarios Apple */
+.btn-secondary-apple {
+  background-color: var(--bg-secondary);
+  color: var(--gray-700);
+  padding: var(--space-3) var(--space-8);
+  border-radius: 9999px;
+  font-weight: var(--font-semibold-apple);
+  transition: all 0.2s ease-apple;
+  transform: translateZ(0);
+  border: 1px solid var(--gray-200);
+  cursor: pointer;
+  min-height: 44px;
+}
+
+.btn-secondary-apple:hover {
+  transform: translateZ(0) scale(1.02);
+  background-color: var(--bg-tertiary);
+  border-color: var(--gray-300);
+}
+
+.btn-secondary-apple:active {
+  transform: translateZ(0) scale(0.98);
+  transition-duration: 0.1s;
+}
+
+/* Cards Apple */
+.card-apple {
+  background: white;
+  border-radius: 16px;
+  box-shadow: var(--shadow-apple-md);
+  transition: all 0.3s ease-apple-out;
+  border: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.card-apple:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-apple-lg);
+}
+
+/* Glass morphism Apple */
+.glass-apple {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Inputs Apple */
+.input-apple {
+  width: 100%;
+  padding: var(--space-3) var(--space-4);
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid var(--gray-200);
+  border-radius: 12px;
+  font-family: var(--font-text);
+  font-size: 1rem;
+  transition: all 0.2s ease-apple;
+  outline: none;
+}
+
+.input-apple:focus {
+  border-color: var(--system-blue);
+  box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.1);
+}
+
+/* =================================================================== */
+/* ANIMACIONES APPLE                                               */
+/* =================================================================== */
+
+.animate-fade-in-apple {
+  animation: fadeInApple 0.8s ease-apple-out;
+}
+
+.animate-slide-up-apple {
+  animation: slideUpApple 0.6s ease-apple-out;
+}
+
+@keyframes fadeInApple {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUpApple {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =================================================================== */
+/* UTILIDADES LEGACY (compatibilidad)                               */
+/* =================================================================== */
+
+.text-display {
+  @apply text-responsive-hero font-extrabold-apple tracking-tight;
+}
+
+.text-headline {
+  @apply text-3xl-apple font-bold-apple;
+}
+
+.text-body {
+  @apply text-lg-apple leading-relaxed;
+}
+
+.section-padding {
+  @apply section-padding-apple;
+}
+
+.container-padding {
+  @apply container-padding-apple;
+}
+
+.responsive-grid {
+  @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-apple-lg;
+}
+
+.transition-smooth {
+  @apply transition-all duration-300 ease-apple-out;
+}
+
+.input-premium {
+  @apply input-apple;
+}
+
+.btn-premium {
+  @apply button-apple touch-target-apple px-8 py-4 font-semibold-apple rounded-full shadow-apple-md focus-apple;
+  background-color: var(--system-blue);
+  color: white;
+}
+
+.btn-premium:hover {
+  @apply shadow-apple-lg;
+}
+
+/* Loading animation Apple */
+.loading-dots::after {
+  content: '';
+  animation: dotsApple 1.5s steps(4, end) infinite;
+}
+
+@keyframes dotsApple {
+  0%, 20% { content: ''; }
+  40% { content: '.'; }
+  60% { content: '..'; }
+  80%, 100% { content: '...'; }
+}
